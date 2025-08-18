@@ -47,7 +47,7 @@ This installation guide will be split into instruction for installing the ROS 2 
 - Clone the repo into the workspace:
   ```bash
   cd $HOME/sim_ws/src
-  git clone https://github.com/f1tenth/f1tenth_gym_ros
+  git clone https://github.com/2025-AILAB-Internship-F1TheBeast/base_f1tenth_gym_ros.git
   ```
 - Maps are automatically detected in the source directory, no manual path configuration needed.
 - Install dependencies with rosdep:
